@@ -1,0 +1,1 @@
+RouterModule.forRoot([ { path: "",redirectTo: '/login', pathMatch: 'full' },
